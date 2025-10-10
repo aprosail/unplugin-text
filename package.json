@@ -11,7 +11,8 @@
     "dev": "vitest"
   },
   "dependencies": {
-    "minimatch": "^10.0.3"
+    "minimatch": "^10.0.3",
+    "unplugin": "^2.3.10"
   },
   "devDependencies": {
     "@types/node": "^24.7.1",
