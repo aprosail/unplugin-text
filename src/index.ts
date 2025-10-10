@@ -1,1 +1,1 @@
-export default function () {}
+export { default as match } from "@/match.js"
